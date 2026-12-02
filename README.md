@@ -11,6 +11,8 @@ injects RTL CSS into the chat interface while keeping code blocks, tool output, 
 
 > If you find this extension useful, please rate it on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=Digitizers.rtl-support&ssr=false#review-details) or [Open VSX](https://open-vsx.org/extension/Digitizers/rtl-support/reviews), and [give it a ⭐ on GitHub](https://github.com/Digitizers/vs-code-rtl-extension) — it helps others discover it!
 
+> Built by [Digitizer](https://www.digitizer.co.il) · [digitizer.studio](https://www.digitizer.studio)
+
 ---
 
 [![GitHub stars](https://img.shields.io/github/stars/Digitizers/vs-code-rtl-extension?style=social)](https://github.com/Digitizers/vs-code-rtl-extension)
